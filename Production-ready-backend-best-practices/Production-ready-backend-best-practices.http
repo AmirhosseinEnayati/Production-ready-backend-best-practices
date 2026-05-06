@@ -1,0 +1,6 @@
+@Production_ready_backend_best_practices_HostAddress = http://localhost:5207
+
+GET {{Production_ready_backend_best_practices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
